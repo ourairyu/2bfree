@@ -1,4 +1,4 @@
-const boughtCount = 35;
+const boughtCount = 36;
 
 const priceLevel = 1;
 
